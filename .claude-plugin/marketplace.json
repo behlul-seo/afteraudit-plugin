@@ -1,0 +1,11 @@
+{
+  "name": "afteraudit",
+  "owner": { "name": "AfterAudit", "url": "https://afteraudit.com" },
+  "plugins": [
+    {
+      "name": "afteraudit",
+      "source": "./",
+      "description": "Free check: do AI assistants recommend your site? Fixes in your agent's format."
+    }
+  ]
+}

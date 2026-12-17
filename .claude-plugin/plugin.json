@@ -1,0 +1,10 @@
+{
+  "name": "afteraudit",
+  "version": "0.1.0",
+  "description": "Ask ChatGPT, Google AI Mode and Claude whether they recommend your site, then let your agent apply the fixes.",
+  "author": { "name": "AfterAudit", "url": "https://afteraudit.com" },
+  "homepage": "https://afteraudit.com",
+  "repository": "https://github.com/behlul-seo/afteraudit-plugin",
+  "license": "MIT",
+  "keywords": ["seo", "geo", "ai-search", "mcp"]
+}

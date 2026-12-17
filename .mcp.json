@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "afteraudit": {
+      "type": "http",
+      "url": "https://mcp.afteraudit.com/mcp"
+    }
+  }
+}
