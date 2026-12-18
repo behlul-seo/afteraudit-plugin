@@ -56,7 +56,7 @@ Never imitate the tools with web fetches or guesses.
 
 Tell the user: once the changes are live, the same questions can be asked again after 7 days to see what changed. Give the link
 the tool returned. On that result page the block "I fixed it, ask again in 7 days" (on a Turkish page: "Düzelttim, 7 gün sonra
-tekrar sor") takes an email address: AfterAudit asks the same engines the same questions 7 days later and mails the before and
+tekrar sorun") takes an email address: AfterAudit asks the same engines the same questions 7 days later and mails the before and
 after, free once per site. Only the user can fill it in; never enter an email address for them. If the tool returned no result
 link, give https://afteraudit.com/check.
 
