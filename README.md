@@ -52,7 +52,7 @@ Ask your agent: "Do AI assistants recommend my site?" or "Run the AfterAudit che
 
 ## The MCP server
 
-`https://mcp.afteraudit.com/mcp`, Streamable HTTP, no login. Two read-only tools:
+`https://mcp.afteraudit.com/mcp`, Streamable HTTP, no login. Two tools; neither writes to your site or account:
 
 | Tool                            | What it does                                                                                                                                                                                |
 | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

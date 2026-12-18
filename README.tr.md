@@ -53,7 +53,7 @@ Ajanınıza "Yapay zeka asistanları sitemi öneriyor mu?" ya da "AfterAudit den
 
 ## MCP sunucusu
 
-`https://mcp.afteraudit.com/mcp` adresinde çalışır. Akış HTTP'si (Streamable HTTP) kullanır, giriş istemez. Salt okunur iki aracı var:
+`https://mcp.afteraudit.com/mcp` adresinde çalışır. Akış HTTP'si (Streamable HTTP) kullanır, giriş istemez. İki aracı var; ikisi de sitenize ya da hesabınıza bir şey yazmaz:
 
 | Araç                            | Ne yapar                                                                                                                                                                                                 |
 | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
