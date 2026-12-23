@@ -53,12 +53,13 @@ Ajanınıza "Yapay zeka asistanları sitemi öneriyor mu?" ya da "AfterAudit den
 
 ## MCP sunucusu
 
-`https://mcp.afteraudit.com/mcp` adresinde çalışır. Akış HTTP'si (Streamable HTTP) kullanır, giriş istemez. İki aracı var; ikisi de sitenize ya da hesabınıza bir şey yazmaz:
+`https://mcp.afteraudit.com/mcp` adresinde çalışır. Akış HTTP'si (Streamable HTTP) kullanır, giriş istemez. Üç aracı var; hiçbiri sitenize ya da hesabınıza bir şey yazmaz:
 
-| Araç                            | Ne yapar                                                                                                                                                                                                 |
-| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `check_site(url, lang, market)` | Denetimi başlatır ya da ilerlemesini ve sonucunu verir. `lang`: `en` ya da `tr`. `market`: US, GB, TR, DE.                                                                                               |
-| `get_fixes(result_id, tool)`    | Biten bir denetimin düzeltmeleri. Üç biçim var: kod ajanı görevi (`claude_code`, `cursor`, `codex`), site kurucu prompt'u (`lovable`, `bolt`, `v0`, `replit`) ve CMS taslağı (`wordpress`, `other_cms`). |
+| Araç                                  | Ne yapar                                                                                                                                                                                                                                 |
+| ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `check_site(url, lang, market)`       | Denetimi başlatır ya da ilerlemesini ve sonucunu verir. `lang`: `en` ya da `tr`. `market`: US, GB, TR, DE.                                                                                                                               |
+| `get_fixes(result_id, tool)`          | Biten bir denetimin düzeltmeleri. Üç biçim var: kod ajanı görevi (`claude_code`, `cursor`, `codex`), site kurucu prompt'u (`lovable`, `bolt`, `v0`, `replit`) ve CMS taslağı (`wordpress`, `other_cms`).                                 |
+| `get_page_checklist(page_type, lang)` | Bir sayfa türü için genel kontrol listesi (`home`, `product`, `category`, `service`, `location`, `pricing`, `article`, `comparison`, `about`, `contact`). Her madde nedenini ve dayanağını söyler: Google'ın belgesi ya da iyi uygulama. |
 
 ## Sınırlar ve dürüstlük
 

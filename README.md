@@ -52,12 +52,13 @@ Ask your agent: "Do AI assistants recommend my site?" or "Run the AfterAudit che
 
 ## The MCP server
 
-`https://mcp.afteraudit.com/mcp`, Streamable HTTP, no login. Two tools; neither writes to your site or account:
+`https://mcp.afteraudit.com/mcp`, Streamable HTTP, no login. Three tools; none of them writes to your site or account:
 
-| Tool                            | What it does                                                                                                                                                                                |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `check_site(url, lang, market)` | Starts the check or returns its progress and result. `lang`: `en` or `tr`. `market`: US, GB, TR, DE.                                                                                        |
-| `get_fixes(result_id, tool)`    | Fixes for a finished check, as a coding-agent task (`claude_code`, `cursor`, `codex`), a site-builder prompt (`lovable`, `bolt`, `v0`, `replit`) or a CMS draft (`wordpress`, `other_cms`). |
+| Tool                                  | What it does                                                                                                                                                                                                                              |
+| ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `check_site(url, lang, market)`       | Starts the check or returns its progress and result. `lang`: `en` or `tr`. `market`: US, GB, TR, DE.                                                                                                                                      |
+| `get_fixes(result_id, tool)`          | Fixes for a finished check, as a coding-agent task (`claude_code`, `cursor`, `codex`), a site-builder prompt (`lovable`, `bolt`, `v0`, `replit`) or a CMS draft (`wordpress`, `other_cms`).                                               |
+| `get_page_checklist(page_type, lang)` | A general checklist for one type of page (`home`, `product`, `category`, `service`, `location`, `pricing`, `article`, `comparison`, `about`, `contact`). Each item gives its reason and rests on Google's documentation or good practice. |
 
 ## Limits and honesty
 

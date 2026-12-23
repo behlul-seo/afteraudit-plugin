@@ -20,6 +20,9 @@ one line for their agent, then ask them to restart the agent:
 
 Never imitate the tools with web fetches or guesses.
 
+The same server also has `get_page_checklist(page_type, lang)`: a general checklist for one type of page, for when a fix means
+writing or rewriting a page. It looks at no site, so never present an item as a finding about the user's site.
+
 ## 1. Which site, which language, which market
 
 1. Find the site's public address in the repository (deploy config, `site` or `homepage` fields, `CNAME`, canonical tags). Ask the
